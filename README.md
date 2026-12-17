@@ -29,9 +29,9 @@ modulated by an analytic angular-spectrum propagation operator.
 
 | Directory | Baseline | Entry scripts |
 | --- | --- | --- |
-| `cnh_based/` | CNH (Augmented HoloNet) | `train.py`, `eval.py`, `eval_usaf.py` |
-| `ryu_based/` | Ryu with a depth-embedding block | `train.py`, `load.py`, `load_ryu_holonet_usaf.py` |
-| `sfo_based/` | SFO-solver | `flex_train.py`, `eval_test.py`, `load_usaf.py` |
+| `cnh_based/` | CNH (Augmented HoloNet) | `train.py`, `eval.py` |
+| `ryu_based/` | Ryu with a depth-embedding block | `train.py`, `load.py` |
+| `sfo_based/` | SFO-solver | `flex_train.py`, `eval_test.py` |
 
 ### Native baselines (`Native_methods/`)
 
