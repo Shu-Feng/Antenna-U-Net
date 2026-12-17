@@ -46,11 +46,5 @@ python train.py
 python eval.py
 ```
 
-Set `USAF = True` in `load.py` to evaluate the USAF-1951 target.
-
-The Comparison and Native CNH `eval.py` scripts conjugate the phase by default.
-Pass `--no-conj` for the original phase, or `--z-mm 205` in Native CNH to
-evaluate only at 205 mm.
-
 `checkpoints/` and `model_pth_saved/` hold the training state and the final
 weights; `pic/` holds the evaluation images.
