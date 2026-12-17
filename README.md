@@ -9,10 +9,10 @@ modulated by an analytic angular-spectrum propagation operator.
 
 | File | What it does |
 | --- | --- |
-| `model.py` | Complex-valued U-Net; applies the analytic ASM operator at the bottleneck and again at two decoder scales; outputs the phase map. |
+| `model.py` | Complex-valued U-Net. |
 | `train.py` | Training entry point. |
-| `load.py` | Evaluation on DIV2K-style images or the USAF-1951 target (phase maps, reconstructions, metrics, timing). |
-| `loss.py` | `NPCC`, `ReconstructionLoss`, `HologramLoss` (phase → ASM reconstruction → reconstruction loss). |
+| `load.py` | Evaluation on DIV2K-style images or the USAF-1951 target . |
+| `loss.py` | `NPCC`, `ReconstructionLoss`, `HologramLoss` . |
 | `ASM.py` | Band-limited angular-spectrum propagation used for numerical reconstruction. |
 | `tools.py` | Image loading and colour helpers. |
 | `training_plots.py` | Loss-curve plotting. |
@@ -24,8 +24,8 @@ modulated by an analytic angular-spectrum propagation operator.
 
 | Directory | Baseline | Entry scripts |
 | --- | --- | --- |
-| `cnh_based/` | CNH (Augmented HoloNet) | `train.py`, `eval.py` |
-| `ryu_based/` | Ryu with a depth-embedding block | `train.py`, `load.py` |
+| `cnh_based/` | CNH | `train.py`, `eval.py` |
+| `ryu_based/` | Ryu | `train.py`, `load.py` |
 | `sfo_based/` | SFO-solver | `flex_train.py`, `eval_test.py` |
 
 ### Native baselines (`Native_methods/`)
