@@ -41,9 +41,6 @@ pip install -r requirements.txt
 python train.py
 python load.py
 
-cd dual_plane
-python load_halfband.py
-
 cd ..\Comparison_methods\cnh_based
 python train.py
 python eval.py
