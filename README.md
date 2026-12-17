@@ -19,11 +19,6 @@ modulated by an analytic angular-spectrum propagation operator.
 | `requirements.txt` | Python dependencies. |
 | `complexPyTorch/` | Complex-valued convolution layers. |
 
-### Dual-plane experiment (`dual_plane/`)
-
-| File | What it does |
-| --- | --- |
-| `load_halfband.py` | Places one image in one half of a 4K canvas, generates its POH and reconstructs it. |
 
 ### Baselines (`Comparison_methods/`)
 
